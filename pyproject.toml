@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Aksa: Activation-Guided Sub-Byte Optimization for Sparse Mixture-of-Experts"
 readme = "README.md"
 license = {text = "Apache-2.0"}
-authors = [{name = "Yash Bhardwaj", email = "founder@lucidmachines.co"}]
+authors = [{name = "Yash Bharadwaj", email = "founder@lucidmachines.co"}]
 requires-python = ">=3.10"
 dependencies = [
     "torch>=2.2.0",

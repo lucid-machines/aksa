@@ -6,7 +6,7 @@
 
 **Official implementation and reproducibility repository for the paper:**
 > **Aksa: Activation-Guided Sub-Byte Optimization for Sparse Mixture-of-Experts**
-> *Yash Bhardwaj — Lucid Machines (`founder@lucidmachines.co`)*
+> *Yash Bharadwaj — Lucid Machines (`founder@lucidmachines.co`)*
 > 📄 [Read the Paper (PDF)](paper/aksa.pdf)
 
 ---
@@ -101,9 +101,9 @@ All raw experimental logs are committed under [`benchmarks/`](benchmarks/):
 ## Citation
 
 ```bibtex
-@article{bhardwaj2026aksa,
+@article{bharadwaj2026aksa,
   title   = {Aksa: Activation-Guided Sub-Byte Optimization for Sparse Mixture-of-Experts},
-  author  = {Bhardwaj, Yash},
+  author  = {Bharadwaj, Yash},
   journal = {Preprint},
   year    = {2026},
   url     = {https://github.com/lucid-machines/aksa}
