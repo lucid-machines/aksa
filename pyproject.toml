@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aksa-optim"
+version = "1.0.0"
+description = "Aksa: Activation-Guided Sub-Byte Optimization for Sparse Mixture-of-Experts"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "Yash Bhardwaj", email = "founder@lucidmachines.co"}]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4.0", "matplotlib>=3.7.0", "transformers>=4.46.0,<5.0.0"]
+
+[project.urls]
+Homepage = "https://lucidmachines.co"
+Repository = "https://github.com/lucid-machines/aksa"
+
+[tool.setuptools.packages.find]
+include = ["aksa*", "lucid_machines*"]
